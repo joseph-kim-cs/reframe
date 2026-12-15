@@ -7,4 +7,4 @@
 - All model calls go through the provider adapter: inpaint(image, mask, prompt, params) -> {image, cost, timing}.
 - Log provider, model, input size, Neurons used, and timings for every call.
 - Work one build step at a time. Stop after each step, summarize what changed, and wait for approval.
-- Commit after each working step with a clear message.
+- Never commit. After each working step, propose a clear commit message; the user commits.
